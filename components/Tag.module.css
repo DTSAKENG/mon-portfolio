@@ -1,0 +1,25 @@
+.tag {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    width: calc(33% - 6px); /* ← 3 par ligne avec le gap */
+    justify-content: center;
+}
+
+.tag:hover {
+    color: aquamarine;
+    transform: translateY(-2px);
+}
+
+.dark {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
